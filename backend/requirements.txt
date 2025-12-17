@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+numpy
+opencv-contrib-python
+python-multipart
+requests
+pydantic
+Pillow
